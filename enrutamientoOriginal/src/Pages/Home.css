@@ -1,0 +1,95 @@
+/* Home.css - ESTILO "DOMINA EL JUEGO" */
+
+.contenedor-div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 90vh; /* Ocupa casi toda la pantalla */
+  
+  /* FONTO: Usaremos un gradiente oscuro para simular una textura de asfalto o carbono.
+     Para un efecto real, podrías usar una imagen de fondo de un atleta en movimiento aquí. */
+  background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%);
+  
+  padding: 60px;
+  text-align: center;
+  font-family: 'Oswald', 'Arial Black', sans-serif; /* Tipografía agresiva */
+  
+  /* Eliminamos el cuadro flotante y la sombra institucional */
+  border-radius: 0; 
+  box-shadow: none; 
+}
+
+.titulo-deportivo {
+  font-size: 6rem; /* Título GIGANTE */
+  font-weight: 900;
+  font-style: italic; /* Esencial para el estilo deportivo */
+  color: white; /* Texto blanco sobre fondo negro */
+  text-transform: uppercase;
+  letter-spacing: -4px; /* Letras muy juntas */
+  line-height: 0.85; /* Texto muy compacto verticalmente */
+  margin-bottom: 20px;
+  text-shadow: 0 0 15px rgba(192, 255, 0, 0.3); /* Un sutil brillo neón */
+}
+
+.subtitulo {
+  font-size: 1.4rem;
+  color: #c0c0c0; /* Gris claro para el subtítulo */
+  max-width: 750px;
+  margin: 0 auto 40px auto;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* El divisor ahora es el acento neón inclinado */
+.home-divider {
+  width: 120px;
+  height: 8px;
+  background-color: #2f15c3; /* Tu verde neón neón */
+  border: none;
+  margin: 30px auto;
+  transform: skewX(-20deg); /* Inclinación dinámica de velocidad */
+}
+
+.info-adicional {
+  margin: 40px 0;
+  padding: 30px;
+  background-color: rgba(255, 255, 255, 0.05); /* Fondo casi invisible */
+  border-radius: 4px;
+  border: 1px solid rgb(255, 255, 255); /* Borde neón tenue */
+  max-width: 600px;
+}
+
+.info-adicional p {
+  margin: 15px 0;
+  font-size: 1.2rem;
+  color: #e0e0e0;
+}
+
+/* El acento neón dentro del texto */
+.info-adicional strong {
+  color: #00eaff;
+}
+
+/* BOTÓN DE ACCIÓN REDISEÑADO */
+.btn-explorar {
+  background-color: transparent; /* Botón de contorno */
+  color: #6965f8; /* Texto neón */
+  border: 3px solid #a097f0; /* Borde neón grueso */
+  padding: 20px 60px;
+  font-size: 1.2rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-style: italic;
+  cursor: pointer;
+  border-radius: 0; /* Estilo cuadrado agresivo */
+  transition: all 0.3s ease;
+  margin-top: 30px;
+}
+
+.btn-explorar:hover {
+  background-color: #939391; /* Se llena de neón al hover */
+  color: #000; /* Texto negro */
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(255, 255, 255, 0.947); /* Brillo intenso */
+}

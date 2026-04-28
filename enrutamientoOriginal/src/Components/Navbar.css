@@ -1,0 +1,63 @@
+/* Navbar.css - DISEÑO DE ALTO RENDIMIENTO */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* Negro profundo para un aspecto premium */
+  background-color: #0a0a0a; 
+  padding: 1rem 4rem; /* Más espaciado a los lados */
+  border-bottom: 2px solid #1a1a1a;
+  position: sticky; /* Se queda fijo arriba */
+  top: 0;
+  z-index: 1000;
+  font-family: 'Oswald', 'Arial Black', sans-serif; /* Tipografía fuerte */
+}
+
+/* El logo "MiProyecto" ahora es el nombre de la marca */
+.navbar-logo h2 {
+  color: white;
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  font-style: italic; /* Da sensación de velocidad */
+  letter-spacing: -1px;
+}
+
+/* El acento de color neón en el logo */
+.navbar-logo span {
+  color: #c0ff00; /* Verde neón neón */
+}
+
+.navbar-links {
+  display: flex;
+  gap: 30px; /* Más espacio entre enlaces */
+}
+
+.nav-item {
+  text-decoration: none;
+  color: #a0a0a0; /* Gris para los enlaces no activos */
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  position: relative;
+  padding-bottom: 5px;
+}
+
+/* Efecto Hover dinámico */
+.nav-item:hover {
+  color: white; /* Se ilumina al pasar */
+}
+
+/* La línea de acento neón que aparece abajo */
+.nav-item:hover::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: #c0ff00; /* Tu verde neón */
+  bottom: 0;
+  left: 0;
+}
